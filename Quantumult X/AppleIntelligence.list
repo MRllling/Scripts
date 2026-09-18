@@ -1,4 +1,8 @@
 HOST-SUFFIX,guzzoni.apple.com,AppleIntelligence
+HOST-SUFFIX,mask-api.fe.apple-dns.net,AppleIntelligence
+HOST-SUFFIX,mask-api.icloud.com,AppleIntelligence
+HOST-SUFFIX,mask-t.apple-dns.net,AppleIntelligence
+HOST-SUFFIX,mask.apple-dns.net,AppleIntelligence
 HOST-WILDCARD,*.smoot.apple.com,AppleIntelligence
 HOST-SUFFIX,apple-relay.cloudflare.com,AppleIntelligence
 HOST-SUFFIX,apple-relay.fastly-edge.com,AppleIntelligence
